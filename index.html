@@ -4,13 +4,13 @@
 <meta name="description" content="キングショット冬の盛典。初日300ptからあと何をすればいい？ 無料列の報酬と、加速1,000分の任務が何日必要かを計算できます。">
 <link rel="stylesheet" href="style.css"></head><body>
 <header><div class="wrap">
-<div class="mast"><b><img class="ico" src="assets/snow.png" width="48" height="48" alt="">KINGSHOT　/　冬の盛典</b><span>2026.12.22　非公式攻略</span></div>
+<div class="awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mast"><b><img class="ico" src="assets/snow.png" width="48" height="48" alt="">KINGSHOT　/　冬の盛典</b><span>2026.12.22　非公式攻略</span></div>
 <div class="hero"><div><small>ギフトベル　｜　7日間の進め方</small>
 <h1>加速を使わずに<br><em>4,000pt</em>に届く？</h1>
 <p>毎日、加速以外の5件を達成すれば届きます。<br>7日間で取りこぼせるのは合計<b>200pt</b>です。</p>
 <a class="cta" href="#calc">自分のポイントで計算する　↓</a></div>
 <img src="assets/bells.svg" width="360" height="300" alt="プレゼントを詰めた赤い靴下と金のベル"></div></div></header>
-<nav aria-label="記事内の目次"><a href="#start">入口</a><a href="#daily">任務</a><a href="#gift">報酬</a><a href="#calc">逆算</a><a href="#end">交換期限</a></nav>
+<nav aria-label="記事内の目次"><a href="#start"><img src="assets/cane.svg" width="38" height="38" alt="">入口</a><a href="#daily"><img src="assets/scroll.png" width="38" height="38" alt="">任務</a><a href="#gift"><img src="assets/gift.png" width="38" height="38" alt="">報酬</a><a href="#calc"><img src="assets/abacus.png" width="38" height="38" alt="">逆算</a><a href="#end"><img src="assets/coin.png" width="38" height="38" alt="">交換期限</a></nav>
 <main>
 <section id="start"><small>01　／　初めてのギフトベル</small><h2>どこを押す？　目印はキャンディー</h2>
 <p>ホーム画面の右上にある「イベント」から<strong>冬の盛典</strong>を探します。冬の盛典を開いたら、上のタブで「冬の願いボックス」と「冬の宝探し」の間にある赤と白のキャンディーをタップ。<strong>ギフトベル</strong>と表示されたら正解です。</p>
@@ -135,4 +135,17 @@ function calc(){
 }
 form.oninput=calc;form.onsubmit=e=>e.preventDefault();
 document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{form.reset();el('pts').value=b.dataset.p;if(b.dataset.p==='0')el('days').value=5;calc()});calc()
+</script><script>
+(()=>{
+ const tabs=[...document.querySelectorAll('nav a')], sections=tabs.map(t=>document.querySelector(t.hash));
+ let last=-1;
+ function mark(){
+  const i=Math.max(0,sections.findLastIndex(el=>el.getBoundingClientRect().top<=125));
+  if(i===last)return;
+  tabs.forEach((tab,j)=>j===i?tab.setAttribute('aria-current','location'):tab.removeAttribute('aria-current'));
+  last=i;
+ }
+ window.addEventListener('scroll',mark,{passive:true});
+ window.addEventListener('resize',mark);mark();
+})();
 </script></body></html>
