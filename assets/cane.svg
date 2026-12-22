@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+<defs><linearGradient id="c" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffe0bb"/></linearGradient></defs>
+<g transform="rotate(32 48 48)" fill="none" stroke-linecap="round">
+<g stroke="#58232a" stroke-width="22"><path id="stick" d="M41 84V30a17 17 0 1 1 34 0v6" stroke="inherit" stroke-width="inherit"/>
+</g><use href="#stick" stroke="url(#c)" style="stroke:url(#c);stroke-width:17"/>
+<path d="M33 79l16-10M33 59l16-10M33 39l16-10M39 13l14 9M60 5l-2 16M79 18l-14 8M83 31l-16 6" stroke="#df2632" stroke-width="8" stroke-linecap="butt"/>
+<path d="M36 83V29q0-10 9-15" stroke="#fff" opacity=".48" stroke-width="3"/></g>
+<g stroke="#174735" stroke-width="2" fill="#51ae55"><path d="M48 47Q34 24 20 24q5 8-6 11 9 4 5 11zM45 49q16-15 40-4-9 5-5 12-10-2-15 8z"/></g>
+<path d="M47 52L24 35M48 51l23 1" stroke="#a9dd65" stroke-width="3"/>
+<g fill="#f13639" stroke="#8e1625" stroke-width="2"><circle cx="40" cy="48" r="8"/><circle cx="55" cy="48" r="8"/><circle cx="46" cy="59" r="8"/></g><path d="M37 45h2m13 0h2M43 56h2" stroke="#ffddd4" stroke-linecap="round" stroke-width="4"/></svg>
+
