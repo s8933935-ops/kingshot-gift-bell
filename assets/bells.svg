@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+<defs>
+<linearGradient id="r" x2=".95" y2=".35"><stop stop-color="#ff7961"/><stop offset=".6" stop-color="#df382e"/><stop offset="1" stop-color="#a31e28"/></linearGradient>
+<linearGradient id="g" x2=".8" y2=".6"><stop stop-color="#ffeab2"/><stop offset=".6" stop-color="#ffba3e"/><stop offset="1" stop-color="#cb7616"/></linearGradient>
+<g id="star" fill="#ffdb88"><path d="M0-14Q1-1 10 0Q1 1 0 14Q-1 1-10 0Q-1-1 0-14"/></g>
+<g id="bell"><circle cy="25" r="9" fill="#df7624"/><rect x="-6" y="-38" width="12" height="20" rx="6" stroke="#fcd786" stroke-width="5" fill="none"/><path d="M-31 20Q-20 12-21-3C-21-36 21-36 21-3Q20 12 31 20Z" fill="url(#g)"/><rect x="-33" y="16" width="66" height="9" rx="4" fill="#ffe491"/><path d="M-12-4Q-12-12-6-14" stroke="#fff6cc" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+</defs>
+<circle cx="179" cy="146" r="132" fill="#246355"/><circle cx="179" cy="146" r="143" stroke="#d5b268" stroke-dasharray="2 7" stroke-width="2" fill="none"/>
+<ellipse cx="183" cy="268" rx="120" ry="13" fill="#092c2a" opacity=".65"/>
+<g transform="rotate(-13 180 135)">
+<path d="M140 96H248V208Q249 259 192 261H98C12 261 36 170 100 176H140Z" fill="url(#r)" stroke="#8e2524" stroke-width="4"/>
+<path d="M50 224Q40 179 98 176Q126 210 100 260Q60 260 50 224M248 197Q188 199 186 261Q251 260 248 197" fill="#fbe5ba"/>
+<path d="M140 140H248M140 169H248" stroke="#fcb169" stroke-width="4"/>
+<path d="M150 155l10-8 10 8-10 8ZM185 155l10-8 10 8-10 8ZM220 155l10-8 10 8-10 8Z" fill="#ffde9a"/>
+<rect x="148" y="44" width="67" height="68" rx="5" fill="#f79b30"/><path d="M181 44v60M146 60h70" stroke="#fff0bc" stroke-width="12"/>
+<path d="M181 44C112 38 152-4 181 44C208-7 249 41 181 44" fill="none" stroke="#ffce62" stroke-width="9"/>
+<path d="M223 95V44C223 12 265 8 265 42" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round"/><path d="M223 95V44C223 12 265 8 265 42" fill="none" stroke="#f34e48" stroke-width="16" stroke-dasharray="11 12"/>
+<rect x="123" y="82" width="142" height="48" rx="16" fill="#fff6df"/><path d="M130 117Q190 135 258 117" stroke="#eed8b5" stroke-width="7" fill="none"/>
+</g>
+<g transform="translate(243 120)"><path d="M0 0C-107-2-55-87 0 0C72-75 99 23 0 0" fill="#5bba73" stroke="#23764b" stroke-width="6"/><use href="#bell" transform="translate(-20 28) rotate(28)"/><use href="#bell" transform="translate(25 36) rotate(-18) scale(1.12)"/><circle r="15" fill="#ee483c"/><circle cx="-4" cy="-5" r="4" fill="#ffb496"/></g>
+<use href="#star" x="77" y="72"/><use href="#star" x="315" y="207"/><use href="#star" x="321" y="83"/><use href="#star" x="34" y="152"/><use href="#star" x="124" y="119"/>
+</svg>
